@@ -577,7 +577,7 @@ with col_right:
 
 st.markdown(f"""
 <div class='insight-card'>
-    💡 <strong style='color:{WHITE};'>Read this together:</strong>
+     <strong style='color:{WHITE};'></strong>
     Segments with high funding (left chart) are crowded — 
     Urban Fitness has attracted <strong>$355M</strong> from 
     GOQii, Ultrahuman, Noise, and Bonatra alone. 
